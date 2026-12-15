@@ -1,8 +1,10 @@
 # Fgo助手 · Android 下载
 
-**[下载 v0.18.18 正式安装包](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.18/FgoAssistant-v0.18.18.apk)**　[更新说明](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.18)　[核对 SHA-256](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.18/SHA256SUMS)
+**[下载 v0.18.19 正式安装包](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/FgoAssistant-v0.18.19.apk)**　[更新说明](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.19)　[核对 SHA-256](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/SHA256SUMS)
 
 适用于 Android 8.0 及以上。可在本机编排技能、换人和出牌，按宝具等级与礼装筛选助战，试算单场羁绊收益。
+
+**新版补刀**　在「编排」中选一面，在「出牌顺序」下方点头像设置主选和备选。快速执行补普通卡和额外回合自动补刀都会使用这个顺序。未设置时按从左到右补齐。
 
 ## 安装与升级
 
@@ -23,6 +25,7 @@
 
 | 正式版 | 主要变化 | 下载 |
 | --- | --- | --- |
+| [v0.18.19](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.19) | 按从者补刀、选卡页识别和换人优化 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/FgoAssistant-v0.18.19.apk) |
 | [v0.18.18](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.18) | 国服强化技能与旧编排选人修正 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.18/FgoAssistant-v0.18.18.apk) |
 | [v0.18.17](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.17) | 羁绊写回、礼装删除、仓库自动选人 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.17/FgoAssistant-v0.18.17.apk) |
 | [v0.18.16](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.16) | 竖屏布局、礼装卡图、截图导入从者 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.16/FgoAssistant-v0.18.16.apk) |
