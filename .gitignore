@@ -1,0 +1,24 @@
+# Public download repository. Publish signed installers through Releases.
+*.apk
+*.aab
+*.zip
+*.keystore
+*.jks
+*.p12
+.env
+.env.*
+local.properties
+.DS_Store
+
+# Signing material, local credentials and diagnostic exports
+*.pfx
+*.pk8
+*.pem
+*.key
+*password*.txt
+keystore.properties
+signing.properties
+signing/
+secrets/
+*.log
+*.hprof
