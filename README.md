@@ -2,13 +2,15 @@
 
 国服 Fate/Grand Order 非官方玩家工具，与游戏运营方无关联。
 
-**[下载 v0.18.19 正式安装包](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/FgoAssistant-v0.18.19.apk)**　[更新说明](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.19)　[核对 SHA-256](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/SHA256SUMS)
+**[下载 v0.19.8 正式安装包](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.8/FgoAssistant-v0.19.8.apk)**　[更新说明](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.8)　[核对 SHA-256](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.8/SHA256SUMS)
 
 [权限与隐私](PRIVACY.md) · [反馈问题](https://github.com/Rexng17/fgo-fuzhu/issues) · [私密报告安全问题](SECURITY.md)
 
 适用于 Android 8.0 及以上。可在本机编排技能、换人和出牌，按宝具等级与礼装筛选助战，试算单场羁绊收益。
 
-**新版补刀**　在「编排」中选一面，在「出牌顺序」下方点头像设置主选和备选。快速执行补普通卡和额外回合自动补刀都会使用这个顺序。未设置时按从左到右补齐。
+**冠位混编**　在「模式选择」中选择「柱子战 · 冠位混编」。需要助手自动选择助战时，请先在首页选「1场自动」试跑。首次出现冠位编队说明或魔术礼装升级提示时，可能需要手动关闭并重新校验。
+
+**补刀设置**　在「编排」中选一面，在「出牌顺序」下方点头像设置主选和备选。快速执行补普通卡和额外回合自动补刀都会使用这个顺序。未设置时按从左到右补齐。
 
 ## 安装与升级
 
@@ -31,6 +33,7 @@
 
 | 正式版 | 主要变化 | 下载 |
 | --- | --- | --- |
+| [v0.19.8](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.8) | 冠位混编助战识别、技能提速与续战检查 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.8/FgoAssistant-v0.19.8.apk) |
 | [v0.18.19](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.19) | 按从者补刀、选卡页识别和换人优化 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/FgoAssistant-v0.18.19.apk) |
 | [v0.18.18](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.18) | 国服强化技能与旧编排选人修正 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.18/FgoAssistant-v0.18.18.apk) |
 | [v0.18.17](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.17) | 羁绊写回、礼装删除、仓库自动选人 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.17/FgoAssistant-v0.18.17.apk) |
