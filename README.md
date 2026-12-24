@@ -2,11 +2,13 @@
 
 国服 Fate/Grand Order 非官方玩家工具，与游戏运营方无关联。
 
-**[下载 v0.19.8 正式安装包](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.8/FgoAssistant-v0.19.8.apk)**　[更新说明](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.8)　[核对 SHA-256](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.8/SHA256SUMS)
+**[下载 v0.19.12 正式安装包](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.12/FgoAssistant-v0.19.12.apk)**　[更新说明](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.12)　[核对 SHA-256](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.12/SHA256SUMS)
 
 [权限与隐私](PRIVACY.md) · [反馈问题](https://github.com/Rexng17/fgo-fuzhu/issues) · [私密报告安全问题](SECURITY.md)
 
 适用于 Android 8.0 及以上。可在本机编排技能、换人和出牌，按宝具等级与礼装筛选助战，试算单场羁绊收益。
+
+**活动道具**　出击和续战沿用游戏里的「自动使用」设置。助手不会检查或切换道具。开启后游戏会按设置消耗道具，建议挂机前先在游戏内核对。助手里的「自动吃苹果」只管恢复行动力。
 
 **冠位混编**　在「模式选择」中选择「柱子战 · 冠位混编」。需要助手自动选择助战时，请先在首页选「1场自动」试跑。首次出现冠位编队说明或魔术礼装升级提示时，可能需要手动关闭并重新校验。
 
@@ -33,10 +35,9 @@
 
 | 正式版 | 主要变化 | 下载 |
 | --- | --- | --- |
+| [v0.19.12](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.12) | 沿用游戏内道具设置，优化宽屏核队和仓库识别 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.12/FgoAssistant-v0.19.12.apk) |
 | [v0.19.8](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.8) | 冠位混编助战识别、技能提速与续战检查 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.8/FgoAssistant-v0.19.8.apk) |
-| [v0.18.19](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.19) | 按从者补刀、选卡页识别和换人优化 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.19/FgoAssistant-v0.18.19.apk) |
-| [v0.18.18](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.18) | 国服强化技能与旧编排选人修正 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.18/FgoAssistant-v0.18.18.apk) |
-| [v0.18.17](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.17) | 羁绊写回、礼装删除、仓库自动选人 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.17/FgoAssistant-v0.18.17.apk) |
-| [v0.18.16](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.18.16) | 竖屏布局、礼装卡图、截图导入从者 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.18.16/FgoAssistant-v0.18.16.apk) |
+| [v0.19.2](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.2) | 柱子战冠位混编与羁绊试算 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.2/FgoAssistant-v0.19.2.apk) |
+| [v0.19.1](https://github.com/Rexng17/fgo-fuzhu/releases/tag/v0.19.1) | 常规连战与补体力 | [APK](https://github.com/Rexng17/fgo-fuzhu/releases/download/v0.19.1/FgoAssistant-v0.19.1.apk) |
 
 每个版本的发布页都附有 `SHA256SUMS`。请下载以 `.apk` 结尾的文件，GitHub 自动生成的 Source code 压缩包仅包含此下载仓库的说明。
